@@ -1,0 +1,4 @@
+id,title,description,date,timeOfDay,crimeTypeId,districtId,policeStationId,latitude,longitude,modusOperandiId
+i_001,Night Theft at Electronics Store,Stolen laptops from back door,2026-06-15,02:00,c_001,d_001,ps_001,12.9715987,77.5945627,mo_001
+i_002,Street Snatching,Gold chain snatched by bikers,2026-06-16,18:30,c_002,d_001,ps_002,12.9351929,77.6244806,mo_002
+i_003,Cyber Fraud,OTP fraud targeting elderly,2026-06-17,11:00,c_003,d_002,ps_003,12.2958104,76.6393805,mo_003

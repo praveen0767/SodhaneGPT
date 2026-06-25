@@ -1,0 +1,19 @@
+{
+  "name": "crimegraph-ai",
+  "version": "1.0.0",
+  "description": "CrimeGraph AI: From fragmented crime records to actionable intelligence. A Catalyst-deployed project.",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "seed": "ts-node scripts/seed.ts",
+    "demo-data": "ts-node scripts/generate-demo-data.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}

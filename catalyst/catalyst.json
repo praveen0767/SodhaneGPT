@@ -1,0 +1,77 @@
+{
+  "project_id": "mock_project_id",
+  "functions": {
+    "functions": [
+      {
+        "name": "dashboard",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "copilot",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "network",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "upload",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "hotspots",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "similar-incidents",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "risk-scores",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "alerts",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "entity-resolution",
+        "type": "advancedio",
+        "language": "nodejs"
+      },
+      {
+        "name": "reports",
+        "type": "advancedio",
+        "language": "nodejs"
+      }
+    ]
+  },
+  "cron": {
+    "crons": [
+      {
+        "name": "refresh-risk-scores",
+        "function": "refresh-risk-scores"
+      },
+      {
+        "name": "refresh-hotspots",
+        "function": "refresh-hotspots"
+      },
+      {
+        "name": "refresh-alerts",
+        "function": "refresh-alerts"
+      },
+      {
+        "name": "generate-weekly-report",
+        "function": "generate-weekly-report"
+      }
+    ]
+  }
+}
